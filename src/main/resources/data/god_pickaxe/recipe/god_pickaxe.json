@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RND",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "R": "god_pickaxe:ruby",
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:diamond",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "god_pickaxe:god_pickaxe",
+    "count": 1
+  }
+}
