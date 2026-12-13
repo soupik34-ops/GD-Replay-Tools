@@ -9,7 +9,7 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
-public class GodPickaxe implements ModInitializer {
+public class SCLib implements ModInitializer {
     public static final String MOD_ID = "god_pickaxe";
 
     public static final Item RUBY = Registry.register(

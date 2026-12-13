@@ -8,7 +8,7 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.scolzkiycub.godpickaxe.GodPickaxe"]
+    "main": ["com.scolzkiycub.godpickaxe.SCLib"]
   },
   "depends": {
     "fabricloader": ">=0.18.1",
