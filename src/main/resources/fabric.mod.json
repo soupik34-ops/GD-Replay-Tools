@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "god_pickaxe",
+  "version": "${version}",
+  "name": "God Pickaxe",
+  "description": "A custom ruby, netherite and diamond God Pickaxe.",
+  "authors": ["ScolzkiyCub"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.scolzkiycub.godpickaxe.GodPickaxe"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
