@@ -19,3 +19,5 @@ The JAR is created in `build/libs/`.
 ## Recipe
 Top row: Ruby, Netherite Ingot, Diamond.  
 Middle and bottom rows: Stick in the center.
+
+God Pickaxe texture: 16x16 pixel art with ruby, netherite and diamond head sections.
