@@ -3,7 +3,7 @@
   "id": "god_pickaxe",
   "version": "${version}",
   "name": "God Pickaxe",
-  "description": "A custom ruby, netherite and diamond God Pickaxe.",
+  "description": "A custom redstone, netherite and diamond God Pickaxe.",
   "authors": ["ScolzkiyCub"],
   "license": "MIT",
   "environment": "*",
